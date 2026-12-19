@@ -1,0 +1,401 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="RMF FM" group-title="pop",RMF FM
+http://195.150.20.9/RMFFM48
+#EXTINF:-1 tvg-name="Polskie Radio 24" group-title="information",Polskie Radio 24
+http://stream3.polskieradio.pl:8080/;.mp3
+#EXTINF:-1 tvg-name="RMF Classic" group-title="classical",RMF Classic
+http://31.192.216.8/RMFCLASSIC48
+#EXTINF:-1 tvg-name="Radioparty.pl Dj Mixes Party" group-title="mixes",Radioparty.pl Dj Mixes Party
+http://djmixes.radioparty.pl:8035/
+#EXTINF:-1 tvg-name="RMF Polskie przeboje" group-title="polish pop music",RMF Polskie przeboje
+http://195.150.20.8/PPRZEBOJE
+#EXTINF:-1 tvg-name="RMF 90s" group-title="90s",RMF 90s
+http://31.192.216.7/90S
+#EXTINF:-1 tvg-name="Radio 357" group-title="adult contemporary",Radio 357
+https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1 tvg-name="RMF Dance" group-title="dance",RMF Dance
+http://31.192.216.10/DANCE
+#EXTINF:-1 tvg-name="Radio ZET" group-title="misc",Radio ZET
+https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
+#EXTINF:-1 tvg-name="VOX FM" group-title="Radio",VOX FM
+http://ic1.smcdn.pl/3990-1.mp3
+#EXTINF:-1 tvg-name="Polskie Radio - Czwórka (Program 4) (AAC+)" group-title="alternative",Polskie Radio - Czwórka (Program 4) (AAC+)
+http://stream3.polskieradio.pl:8956/;
+#EXTINF:-1 tvg-name="RMF 80s Disco" group-title="disco",RMF 80s Disco
+http://195.150.20.9/80SDISCO
+#EXTINF:-1 tvg-name="Radio Wnet" group-title="Radio",Radio Wnet
+http://audio.radiownet.pl:8000/stream
+#EXTINF:-1 tvg-name="RMF FM" group-title="Radio",RMF FM
+http://31.192.216.8/rmf_fm
+#EXTINF:-1 tvg-name="Polskie Radio - Czwórka" group-title="Radio",Polskie Radio - Czwórka
+http://stream3.polskieradio.pl:8906/;stream
+#EXTINF:-1 tvg-name="Antyradio" group-title="Radio",Antyradio
+https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
+#EXTINF:-1 tvg-name="Radio Szczecin (128K MP3)" group-title="szczecin",Radio Szczecin (128K MP3)
+http://stream4.nadaje.com:11986/prs
+#EXTINF:-1 tvg-name="RMF 80s" group-title="80s",RMF 80s
+http://195.150.20.9/80S
+#EXTINF:-1 tvg-name="Radioparty.pl House Party" group-title="house",Radioparty.pl House Party
+http://house.radioparty.pl:8010/
+#EXTINF:-1 tvg-name="Radio Maryja" group-title="Radio",Radio Maryja
+http://198.50.238.178:5946/stream
+#EXTINF:-1 tvg-name="Radioparty.pl Energy2000" group-title="party",Radioparty.pl Energy2000
+http://energy2000.radioparty.pl:8005/
+#EXTINF:-1 tvg-name="Radio Gdansk" group-title="pop",Radio Gdansk
+http://stream.task.gda.pl:8000/rg1
+#EXTINF:-1 tvg-name="Radio Silesia" group-title="catholic",Radio Silesia
+http://s1.slotex.pl:7926/
+#EXTINF:-1 tvg-name="Radio RMF24.pl" group-title="classic rock",Radio RMF24.pl
+https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
+#EXTINF:-1 tvg-name="RMF24" group-title="Radio",RMF24
+http://rmfstream1.interia.pl/rmf_24
+#EXTINF:-1 tvg-name="RMF Ballady" group-title="ballads",RMF Ballady
+http://195.150.20.7/NOSTALGIA
+#EXTINF:-1 tvg-name="Radio Plus" group-title="Radio",Radio Plus
+https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
+#EXTINF:-1 tvg-name="Radioparty.pl Vocal Trance" group-title="party",Radioparty.pl Vocal Trance
+http://s2.radioparty.pl:8025/vocaltrance
+#EXTINF:-1 tvg-name="Rock Radio" group-title="polish",Rock Radio
+https://radiostream.pl/tuba8-1.mp3?cache=1650763965
+#EXTINF:-1 tvg-name="Radio Italo4you 64kbps" group-title="Radio",Radio Italo4you 64kbps
+http://s0.radiohost.pl:8018/Italo4you
+#EXTINF:-1 tvg-name="RMF Hip Hop" group-title="hiphop",RMF Hip Hop
+http://195.150.20.8/HIPHOP
+#EXTINF:-1 tvg-name="Radioparty.pl Energy 2000 AAC+" group-title="dance",Radioparty.pl Energy 2000 AAC+
+http://s2.radioparty.pl:8040/energy2000
+#EXTINF:-1 tvg-name="Radioparty.pl" group-title="Radio",Radioparty.pl
+http://s7.radioparty.pl:8000/
+#EXTINF:-1 tvg-name="Minimal Mix Radio" group-title="dub",Minimal Mix Radio
+http://orion.shoutca.st:8750/
+#EXTINF:-1 tvg-name="Radio Krakow" group-title="local news",Radio Krakow
+http://stream3.nadaje.com:9116/radiokrakow
+#EXTINF:-1 tvg-name="Radio Eska Kraków" group-title="pop dance",Radio Eska Kraków
+http://ic1.smcdn.pl/2070-1.mp3
+#EXTINF:-1 tvg-name="RMF PRL" group-title="Radio",RMF PRL
+http://195.150.20.8/PRL
+#EXTINF:-1 tvg-name="ESKA GORĄCA 100 " group-title="trance",ESKA GORĄCA 100 
+http://ic1.smcdn.pl/6120-1.mp3
+#EXTINF:-1 tvg-name="SmoothJazz.com.pl" group-title="smooth jazz",SmoothJazz.com.pl
+https://bcast.vigormultimedia.com:48888/sjcompl320mp3
+#EXTINF:-1 tvg-name="Polskie Radio Katowice" group-title="polskieradio",Polskie Radio Katowice
+http://stream4.nadaje.com:9212/radiokatowice
+#EXTINF:-1 tvg-name="radio złote przeboje" group-title="pop",radio złote przeboje
+http://radiostream.pl/tuba8928-1.mp3
+#EXTINF:-1 tvg-name="Radio Park FM" group-title="pop",Radio Park FM
+http://sluchaj.radiopark.com.pl:8048/
+#EXTINF:-1 tvg-name="Radio RMF FM" group-title="classical",Radio RMF FM
+http://195.150.20.5/rmf_fm
+#EXTINF:-1 tvg-name="Radio Gra Torun" group-title="pop",Radio Gra Torun
+http://31.192.216.7:8000/radio_gra
+#EXTINF:-1 tvg-name="Radio Party - Kanał Główny" group-title="electronic",Radio Party - Kanał Główny
+https://s2.radioparty.pl:8015/stream?nocache=4171
+#EXTINF:-1 tvg-name="357" group-title="Radio",357
+https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1 tvg-name="RMF Gold" group-title="golden oldies",RMF Gold
+http://195.150.20.9/GOLD
+#EXTINF:-1 tvg-name="Polskie Radio Program 2" group-title="polskieradio",Polskie Radio Program 2
+http://stream3.polskieradio.pl:8952/;.mp3
+#EXTINF:-1 tvg-name="RadioFEST" group-title="hits",RadioFEST
+https://play.radiofest.pl:8443/fest
+#EXTINF:-1 tvg-name="Anty Radio" group-title="Radio",Anty Radio
+https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361
+#EXTINF:-1 tvg-name="RMF Classic" group-title="classical",RMF Classic
+http://rmfstream1.interia.pl:8000/rmf_classic
+#EXTINF:-1 tvg-name="Radio Pogoda Poznań" group-title="local news",Radio Pogoda Poznań
+http://stream30.radiostream.pl/tuba138-1.mp3
+#EXTINF:-1 tvg-name="ESKA - Do Pracy" group-title="dance",ESKA - Do Pracy
+https://waw.ic.smcdn.pl/6140-1.mp3
+#EXTINF:-1 tvg-name="Radio RMF24.PL" group-title="music",Radio RMF24.PL
+https://rs201-krk.rmfstream.pl/RMF24
+#EXTINF:-1 tvg-name="Radio Kampus" group-title="Radio",Radio Kampus
+http://193.0.98.66:8005/
+#EXTINF:-1 tvg-name="Polskie Radio Kierowców" group-title="classic rock",Polskie Radio Kierowców
+http://stream3.polskieradio.pl:8918/
+#EXTINF:-1 tvg-name="Radio Wroclaw" group-title="rock",Radio Wroclaw
+http://stream4.nadaje.com:9240/prw
+#EXTINF:-1 tvg-name="Polskie Radio Jedynka AAC" group-title="Radio",Polskie Radio Jedynka AAC
+http://stream3.polskieradio.pl:8950/;.mp3
+#EXTINF:-1 tvg-name="Radio Republika" group-title="news",Radio Republika
+https://ssl-1.radiotvrepublika.pl:12698/stream
+#EXTINF:-1 tvg-name="Radio eM" group-title="catholic",Radio eM
+http://194.181.177.253:8000/
+#EXTINF:-1 tvg-name="Radio Złote Przeboje Białystok" group-title="Radio",Radio Złote Przeboje Białystok
+https://radiostream.pl/tuba8900-1.mp3?cache=1647512038
+#EXTINF:-1 tvg-name="ESKA - Gorąca 20" group-title="dance",ESKA - Gorąca 20
+https://waw.ic.smcdn.pl/6130-1.mp3
+#EXTINF:-1 tvg-name="Złote Przeboje Poznań" group-title="adult contemporary",Złote Przeboje Poznań
+http://radiostream.pl/tuba8926-1.mp3
+#EXTINF:-1 tvg-name="Radio Dwójka (AAC)" group-title="polskieradio",Radio Dwójka (AAC)
+http://mp3.polskieradio.pl:8952/
+#EXTINF:-1 tvg-name="Radio7 Mława" group-title="Radio",Radio7 Mława
+http://stream.radio7.pl:443/radio7.mp3
+#EXTINF:-1 tvg-name="Radio Złote Przeboje Wrocław" group-title="classic hits",Radio Złote Przeboje Wrocław
+https://radiostream.pl/tuba9-1.mp3
+#EXTINF:-1 tvg-name="Radio Parada 96.00 fm" group-title="Radio",Radio Parada 96.00 fm
+http://stream4.nadaje.com:15274/live
+#EXTINF:-1 tvg-name="ESKA IMPRESKA " group-title="pop",ESKA IMPRESKA 
+http://ic1.smcdn.pl/6030-1.mp3
+#EXTINF:-1 tvg-name="Radio Eska Warszawa" group-title="Radio",Radio Eska Warszawa
+https://waw.ic.smcdn.pl/2380-1.mp3
+#EXTINF:-1 tvg-name="ESKA - Summer City" group-title="dance",ESKA - Summer City
+https://waw.ic.smcdn.pl/6120-1.mp3
+#EXTINF:-1 tvg-name="Paranormalium" group-title="talk",Paranormalium
+http://shoutcast.paranormalium.pl:8000/5
+#EXTINF:-1 tvg-name=" Radio ZET Chilli " group-title="Radio", Radio ZET Chilli 
+https://ch.cdn.eurozet.pl/chi-net.mp3
+#EXTINF:-1 tvg-name="JEDYNKA " group-title="public",JEDYNKA 
+http://stream3.polskieradio.pl:8900/;
+#EXTINF:-1 tvg-name="Radio Mirage - Italo Dance" group-title="Radio",Radio Mirage - Italo Dance
+https://ssl-1.radiohost.pl:9569/stream
+#EXTINF:-1 tvg-name="RMF Dance" group-title="128 kbit/s",RMF Dance
+http://rmfstream1.interia.pl:8000/rmf_dance
+#EXTINF:-1 tvg-name="RMF Swieta" group-title="christmas music",RMF Swieta
+http://195.150.20.7/SWIETA
+#EXTINF:-1 tvg-name="Meloradio FM" group-title="dance",Meloradio FM
+https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5
+#EXTINF:-1 tvg-name="Radio Mirage - Euro Dance" group-title="euro disco",Radio Mirage - Euro Dance
+http://s0.radiohost.pl:9569/;
+#EXTINF:-1 tvg-name="RMF PRL + FAKTY" group-title="Radio",RMF PRL + FAKTY
+http://195.150.20.8/PRLF
+#EXTINF:-1 tvg-name="rockserwis.fm (ACC+)" group-title="Radio",rockserwis.fm (ACC+)
+http://radio.rockserwis.fm/live.aac
+#EXTINF:-1 tvg-name="RMF Polski Rock" group-title="polish rock",RMF Polski Rock
+http://195.150.20.9/rmf_polski_rock
+#EXTINF:-1 tvg-name="PR TRÓJKA " group-title="public",PR TRÓJKA 
+https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Polskie Radio - Chopin (Radio Chopin) (AAC+)" group-title="chopin",Polskie Radio - Chopin (Radio Chopin) (AAC+)
+http://stream3.polskieradio.pl:8960/;
+#EXTINF:-1 tvg-name="Radio RAM" group-title="Radio",Radio RAM
+http://stream4.nadaje.com:9220/ram
+#EXTINF:-1 tvg-name="Zloteprzeboje" group-title="Radio",Zloteprzeboje
+https://radiostream.pl/tuba8904-1.mp3
+#EXTINF:-1 tvg-name="ZET DANCE " group-title="dance",ZET DANCE 
+http://pl01.cdn.eurozet.pl/ZETDAN.mp3
+#EXTINF:-1 tvg-name="Radio Eska Warszawa" group-title="Radio",Radio Eska Warszawa
+http://waw.ic.smcdn.pl/2380-1.mp3
+#EXTINF:-1 tvg-name="Radioparty.pl ACC+" group-title="dance",Radioparty.pl ACC+
+http://s2.radioparty.pl:7000/stream64aac
+#EXTINF:-1 tvg-name="RMF 70s" group-title="Radio",RMF 70s
+http://31.192.216.7/70S
+#EXTINF:-1 tvg-name="Muzyczne Radio" group-title="Radio",Muzyczne Radio
+http://stream3.technologicznie.net/muzyczne_radio_192.mp3
+#EXTINF:-1 tvg-name="Radio Mbox - Disco Polo" group-title="disco",Radio Mbox - Disco Polo
+http://s3.slotex.pl:7222/stream
+#EXTINF:-1 tvg-name="VOX FM DISCO 90" group-title="pop",VOX FM DISCO 90
+http://ic1.smcdn.pl/6170-1.mp3
+#EXTINF:-1 tvg-name="RMF 90s Dance" group-title="dance",RMF 90s Dance
+http://195.150.20.7/90SDANCE
+#EXTINF:-1 tvg-name="ESKA GORĄCA 20" group-title="pop",ESKA GORĄCA 20
+http://ic1.smcdn.pl/6130-1.mp3
+#EXTINF:-1 tvg-name="RMF Disco polo" group-title="Radio",RMF Disco polo
+http://31.192.216.4/rmf_disco_polo
+#EXTINF:-1 tvg-name="Polskie Radio Poznań" group-title="Radio",Polskie Radio Poznań
+http://stream4.nadaje.com:8578/poznan
+#EXTINF:-1 tvg-name="Chillout Radio" group-title="Radio",Chillout Radio
+http://panel.nadaje.com:9004/
+#EXTINF:-1 tvg-name="Radio RMF MAXX" group-title="pop",Radio RMF MAXX
+http://rs202-krk.rmfstream.pl/RMFMAXXX48
+#EXTINF:-1 tvg-name="Radioparty.pl Trance Party" group-title="trance",Radioparty.pl Trance Party
+http://trance.radioparty.pl:8015/
+#EXTINF:-1 tvg-name="RMF Blues" group-title="blues",RMF Blues
+http://31.192.216.10/BLUES
+#EXTINF:-1 tvg-name="RMF MAXXX Hop bec" group-title="pop",RMF MAXXX Hop bec
+http://31.192.216.10/HOPBEC
+#EXTINF:-1 tvg-name="Polskie Radio Czwórka" group-title="Radio",Polskie Radio Czwórka
+https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="RMF 2000" group-title="Radio",RMF 2000
+http://31.192.216.7/2000
+#EXTINF:-1 tvg-name="Radio Warszawa 106.2" group-title="Radio",Radio Warszawa 106.2
+http://streaming01.technologicznie.net:8765/radio_warszawa.mp3
+#EXTINF:-1 tvg-name="RMF MAXXX 99.7 Pomorze" group-title="pop",RMF MAXXX 99.7 Pomorze
+https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
+#EXTINF:-1 tvg-name="RMF Dance" group-title="Radio",RMF Dance
+http://217.74.72.6/rmf_dance
+#EXTINF:-1 tvg-name="Radio Zlote Przeboje Wroclaw" group-title="misc",Radio Zlote Przeboje Wroclaw
+https://radiostream.pl/tuba8940-1.mp3
+#EXTINF:-1 tvg-name="Radio Plus 106.1 Kraków" group-title="Radio",Radio Plus 106.1 Kraków
+https://waw.ic.smcdn.pl/4070-1.mp3
+#EXTINF:-1 tvg-name="Radio Chopin" group-title="classical",Radio Chopin
+http://stream3.polskieradio.pl:8910/
+#EXTINF:-1 tvg-name="Antyradio" group-title="Radio",Antyradio
+https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx?audio=5
+#EXTINF:-1 tvg-name="RMF Party" group-title="party",RMF Party
+http://195.150.20.7/PARTY
+#EXTINF:-1 tvg-name="RMF Rock" group-title="rock",RMF Rock
+http://195.150.20.7/ROCK
+#EXTINF:-1 tvg-name="Kiss FM Poland" group-title="dance",Kiss FM Poland
+https://streaming.g-news.pl:8090/kissfm
+#EXTINF:-1 tvg-name="Radio Rekord FM" group-title="pop",Radio Rekord FM
+http://stream2.nadaje.com:8108/
+#EXTINF:-1 tvg-name="Radio Anime24" group-title="anime",Radio Anime24
+http://91.232.4.33:7028/;
+#EXTINF:-1 tvg-name="PLUS" group-title="Radio",PLUS
+https://pl.cdn.eurozet.pl/plu-gdn.mp3
+#EXTINF:-1 tvg-name="Mirage Space" group-title="Radio",Mirage Space
+http://s0.radiohost.pl:9563/
+#EXTINF:-1 tvg-name="RMF Polskie przeboje + FAKTY" group-title="polish pop music",RMF Polskie przeboje + FAKTY
+http://195.150.20.8/PPRZEBOJEF
+#EXTINF:-1 tvg-name="Chilli ZET Deep" group-title="Radio",Chilli ZET Deep
+http://ch02.cdn.eurozet.pl/CHIDEP.mp3
+#EXTINF:-1 tvg-name="Rockserwis.fm" group-title="avant-garde",Rockserwis.fm
+http://radio.rockserwis.fm/live
+#EXTINF:-1 tvg-name="SmoothJazz.com.pl" group-title="smooth jazz",SmoothJazz.com.pl
+https://bcast.vigormultimedia.com:48888/sjcompl192aac
+#EXTINF:-1 tvg-name="Radio Centrum Lublin" group-title="poland",Radio Centrum Lublin
+https://stream12.hosterion.pl/stream/akademickieradiocentrum
+#EXTINF:-1 tvg-name="Radio ZET" group-title="Radio",Radio ZET
+https://hub.radiostream.pl/stream.pls?radio=8400&type=none&dist=zet&app=none&coding=aac&redirect=true
+#EXTINF:-1 tvg-name="RMF Muzyka_Filmowa" group-title="Radio",RMF Muzyka_Filmowa
+http://31.192.216.5/rmf_muzyka_filmowa
+#EXTINF:-1 tvg-name="RMF Rock Progresywny" group-title="progressive rock",RMF Rock Progresywny
+http://195.150.20.8/ROCKPROGRESYWNY
+#EXTINF:-1 tvg-name="Radio SAR - Studencka Agencja Radiowa" group-title="blues",Radio SAR - Studencka Agencja Radiowa
+https://stream.radiosar.pl/hdmain.mp3
+#EXTINF:-1 tvg-name="Radio Szczecin (64K AAC)" group-title="variety",Radio Szczecin (64K AAC)
+http://stream4.nadaje.com:11986/prs.aac
+#EXTINF:-1 tvg-name="VOX FM 128kbps" group-title="Radio",VOX FM 128kbps
+https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm
+#EXTINF:-1 tvg-name="DISCOPARTY.PL - Kanał disco" group-title="Radio",DISCOPARTY.PL - Kanał disco
+https://s1.slotex.pl/shoutcast/7432/stream
+#EXTINF:-1 tvg-name="Toksyna FM PsyTrance" group-title="psytrance",Toksyna FM PsyTrance
+http://s01.toksyna.fm:8030/
+#EXTINF:-1 tvg-name="Radio Plus Gdansk" group-title="classic hits",Radio Plus Gdansk
+https://pl05.cdn.eurozet.pl/plu-gdn.mp3
+#EXTINF:-1 tvg-name="Radia Zet " group-title="Radio",Radia Zet 
+http://zt.cdn.eurozet.pl/zet-old.mp3
+#EXTINF:-1 tvg-name="Trendy Radio" group-title="Radio",Trendy Radio
+http://stream.trendyradio.pl:8000/h
+#EXTINF:-1 tvg-name="Radio Nowy Świat" group-title="adult contemporary",Radio Nowy Świat
+https://go-audio.toya.net.pl/63214
+#EXTINF:-1 tvg-name="RMF Chillout" group-title="chillout",RMF Chillout
+http://31.192.216.8/CHILLOUT
+#EXTINF:-1 tvg-name="RMF Ballady + FAKTY" group-title="ballads",RMF Ballady + FAKTY
+http://195.150.20.7/NOSTALGIAF
+#EXTINF:-1 tvg-name="ZET Same Hity" group-title="zet hit",ZET Same Hity
+https://zt.cdn.eurozet.pl/ZETHIT.mp3
+#EXTINF:-1 tvg-name="MojePolskieRadio - PolskieRadio24" group-title="Radio",MojePolskieRadio - PolskieRadio24
+http://stream3.polskieradio.pl:8080/
+#EXTINF:-1 tvg-name="VOX FM HIT 22" group-title="pop",VOX FM HIT 22
+http://ic1.smcdn.pl/6020-1.mp3
+#EXTINF:-1 tvg-name="RMF Koledy" group-title="christmas music",RMF Koledy
+http://31.192.216.7/KOLEDY
+#EXTINF:-1 tvg-name="Radio Piekary  88.7FM" group-title="Radio",Radio Piekary  88.7FM
+https://n21a-eu.rcs.revma.com/0rg0mztk33bwv?rj-ttl=5&rj-tok=AAABnDF1SJoAi5xp4z8vj4ZXKA
+#EXTINF:-1 tvg-name="Radio RDN Małopolska" group-title="christian",Radio RDN Małopolska
+https://stream1.dabcom.pl/rdn_mpl
+#EXTINF:-1 tvg-name="DiscoParty.pl - Disco Impreza" group-title="Radio",DiscoParty.pl - Disco Impreza
+https://s3.slotex.pl/shoutcast/7046/stream?sid=1
+#EXTINF:-1 tvg-name="Radio Alex" group-title="folk",Radio Alex
+http://proxima.shoutca.st:9045/stream
+#EXTINF:-1 tvg-name="RMF Sloneczne Przeboje" group-title="pop",RMF Sloneczne Przeboje
+http://195.150.20.8/SPRZEBOJE
+#EXTINF:-1 tvg-name="VOX FM DISCO PARTY" group-title="pop",VOX FM DISCO PARTY
+http://ic1.smcdn.pl/6180-1.mp3
+#EXTINF:-1 tvg-name="RMF Smooth Jazz" group-title="smooth jazz",RMF Smooth Jazz
+http://31.192.216.8/SJAZZ
+#EXTINF:-1 tvg-name="Rmf Fm Polska" group-title="Radio",Rmf Fm Polska
+https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48
+#EXTINF:-1 tvg-name="Radio Opole" group-title="variety",Radio Opole
+http://dab.radio.opole.pl:8070/1
+#EXTINF:-1 tvg-name="Radio Disco-Dance" group-title="70",Radio Disco-Dance
+https://radiodd.cloud/radio/8000/radio.mp3
+#EXTINF:-1 tvg-name="RMF Classic Rock" group-title="classic rock",RMF Classic Rock
+https://rs201-krk.rmfstream.pl/rmf_classic_rock
+#EXTINF:-1 tvg-name="MojePolskieRadio - Czworka" group-title="Radio",MojePolskieRadio - Czworka
+http://stream3.polskieradio.pl:8906/
+#EXTINF:-1 tvg-name="RMF w pracy" group-title="Radio",RMF w pracy
+http://31.192.216.10/WPRACY
+#EXTINF:-1 tvg-name="Radio 5" group-title="Radio",Radio 5
+https://streaming.radio5.com.pl:8888/radio5suwalki
+#EXTINF:-1 tvg-name="Katolickie Radio Podlasie" group-title="christian",Katolickie Radio Podlasie
+http://s1.slotex.pl:7038/
+#EXTINF:-1 tvg-name="Radio Chrzescijanin Muzyka instrumentalna" group-title="Radio",Radio Chrzescijanin Muzyka instrumentalna
+http://s1.slotex.pl:7172/
+#EXTINF:-1 tvg-name="Radio RMF - 80s Disco" group-title="decades",Radio RMF - 80s Disco
+http://31.192.216.10/80SDISCO
+#EXTINF:-1 tvg-name="Radio Poland" group-title="news",Radio Poland
+https://stream85.polskieradio.pl/pr5/pr5.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Plus Krakow" group-title="classical",Radio Plus Krakow
+https://ic2.smcdn.pl/4070-1.mp3
+#EXTINF:-1 tvg-name="TokFM" group-title="news",TokFM
+http://stream30.radiostream.pl/tuba10-1.mp3
+#EXTINF:-1 tvg-name="Radio Zet na Rower -om" group-title="dance",Radio Zet na Rower -om
+https://zt06.cdn.eurozet.pl/ZETNAR.mp3?t=1709720397160?redirected=06
+#EXTINF:-1 tvg-name="Radio ZET - 2000" group-title="decades",Radio ZET - 2000
+https://zt04.cdn.eurozet.pl/ZET200.mp3
+#EXTINF:-1 tvg-name="Radio Leliwa" group-title="Radio",Radio Leliwa
+http://streaming.g-news.pl:8050/leliwa
+#EXTINF:-1 tvg-name="RMF Polski Hip Hop" group-title="rmf polski hip hop",RMF Polski Hip Hop
+http://217.74.72.10/rmf_trend_sounds
+#EXTINF:-1 tvg-name="Radio RM80" group-title="dance",Radio RM80
+http://91.232.4.33:9011/stream
+#EXTINF:-1 tvg-name="RMF FM 128 Kbps" group-title="hits",RMF FM 128 Kbps
+https://rs101-krk.rmfstream.pl/rmf_fm
+#EXTINF:-1 tvg-name="RMF Hip Hop + FAKTY" group-title="hiphop",RMF Hip Hop + FAKTY
+http://195.150.20.8/HIPHOPF
+#EXTINF:-1 tvg-name="Radio Afera" group-title="alternative",Radio Afera
+http://radio.afera.com.pl/afera128.mp3
+#EXTINF:-1 tvg-name="Slonskie Radio Hitmix" group-title="Radio",Slonskie Radio Hitmix
+http://s1.slotex.pl:7294/
+#EXTINF:-1 tvg-name="Antyradio Made In Poland" group-title="polish rock",Antyradio Made In Poland
+https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04
+#EXTINF:-1 tvg-name="ZET Pop Rock" group-title="zet pop rock",ZET Pop Rock
+https://zt.cdn.eurozet.pl/ZETPRK.mp3
+#EXTINF:-1 tvg-name="Radio Centrum" group-title="country",Radio Centrum
+http://shot4.inten.pl:8888/rcfm.mp3
+#EXTINF:-1 tvg-name="ZET Impreza" group-title="zet impreza",ZET Impreza
+https://zt.cdn.eurozet.pl/ZETPAR.mp3
+#EXTINF:-1 tvg-name="RMF Gold + FAKTY" group-title="golden oldies",RMF Gold + FAKTY
+http://195.150.20.9/GOLDF
+#EXTINF:-1 tvg-name="Radio DHT (kanał główny)" group-title="aaa",Radio DHT (kanał główny)
+https://radiodht.com/stream_main/
+#EXTINF:-1 tvg-name="Radio Misiek" group-title="biesiada",Radio Misiek
+http://stream.zeno.fm/5hfdntgf8yzuv
+#EXTINF:-1 tvg-name="RMF Club" group-title="club",RMF Club
+http://31.192.216.7/CLUB
+#EXTINF:-1 tvg-name="RMF Fitness" group-title="fitness",RMF Fitness
+http://31.192.216.7/FITNESS
+#EXTINF:-1 tvg-name="RMF Dla dzieci" group-title="kids",RMF Dla dzieci
+http://195.150.20.8/BABY
+#EXTINF:-1 tvg-name="ModFM" group-title="amiga",ModFM
+http://radio.modules.pl:8500/;
+#EXTINF:-1 tvg-name="SUPER NOWA RZESZÓW " group-title="pop",SUPER NOWA RZESZÓW 
+http://ic1.smcdn.pl/1240-1.mp3
+#EXTINF:-1 tvg-name="R357" group-title="Radio",R357
+https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8
+#EXTINF:-1 tvg-name="Radio Maryja" group-title="catholic",Radio Maryja
+http://51.68.135.155/stream
+#EXTINF:-1 tvg-name="RMFmaxx" group-title="Radio",RMFmaxx
+http://31.192.216.4/rmf_maxxx
+#EXTINF:-1 tvg-name="Radio AKADERA" group-title="university radio",Radio AKADERA
+http://stream4.nadaje.com:11846/;
+#EXTINF:-1 tvg-name="Radio Victoria" group-title="Radio",Radio Victoria
+http://stream.v4.radiovictoria.pl:8176/;
+#EXTINF:-1 tvg-name="Wasze Radio FM" group-title="Radio",Wasze Radio FM
+https://sluchaj.link:5443/wasze
+#EXTINF:-1 tvg-name="RMF Relaks" group-title="relaxation",RMF Relaks
+http://31.192.216.8/RELAKS
+#EXTINF:-1 tvg-name="Eska - Rzeszów" group-title="Radio",Eska - Rzeszów
+http://ic1.smcdn.pl/2240-1.mp3
+#EXTINF:-1 tvg-name="Super FM" group-title="pop",Super FM
+http://stream.super.fm:8000/superfm.mp3
+#EXTINF:-1 tvg-name="RMF 2 Pop" group-title="pop",RMF 2 Pop
+http://195.150.20.8/RMF2
+#EXTINF:-1 tvg-name="Radio Baobab" group-title="Radio",Radio Baobab
+http://stream.radiobaobab.pl:8000/radiobaobab.mp3
+#EXTINF:-1 tvg-name="RMF 80s + FAKTY" group-title="80s",RMF 80s + FAKTY
+http://195.150.20.9/80SF
+#EXTINF:-1 tvg-name="RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet" group-title="club",RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet
+https://s.radiocmp3.eu/djset256
+#EXTINF:-1 tvg-name="RMF 80s Disco + FAKTY" group-title="disco",RMF 80s Disco + FAKTY
+http://195.150.20.9/80SDISCOF
+#EXTINF:-1 tvg-name="Radio Mirage - ItaloDance Channel" group-title="electronic",Radio Mirage - ItaloDance Channel
+http://91.232.4.33:9569/Stream1
+#EXTINF:-1 tvg-name="RMF3 Pop Rock" group-title="pop rock",RMF3 Pop Rock
+http://195.150.20.8/RMF3
+#EXTINF:-1 tvg-name="RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny" group-title="club",RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny
+https://s.radiocmp3.eu/stream256
+#EXTINF:-1 tvg-name="RMF MAXX Hop bęc'" group-title="rmf hop bęc",RMF MAXX Hop bęc"
+http://195.150.20.244/rmf_hop_bec
+#EXTINF:-1 tvg-name="Radio RMF Hard and Heavy" group-title="hard rock",Radio RMF Hard and Heavy
+http://31.192.216.10/HARDHEAVY
